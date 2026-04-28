@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.0" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+    
+    <listener>
+        <listener-class>database.InitConnexion</listener-class>
+    </listener>
+
+    <!-- Filtre de permissions -->
+    <filter>
+        <filter-name>FiltrePermission</filter-name>
+        <filter-class>filter.FiltrePermission</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>FiltrePermission</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+    
+    <!-- ServletPompier --> 
+    <servlet>
+        <servlet-name>ServletPompier</servlet-name>
+        <servlet-class>servlet.ServletPompier</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletPompier</servlet-name>
+        <url-pattern>/ServletPompier/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletPompier</servlet-name>
+        <url-pattern>/ServletPompier/consulter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletPompier</servlet-name>
+        <url-pattern>/ServletPompier/ajouter</url-pattern>
+    </servlet-mapping>
+    
+    <!-- ServletCaserne -->
+    <servlet>
+        <servlet-name>ServletCaserne</servlet-name>
+        <servlet-class>servlet.ServletCaserne</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletCaserne</servlet-name>
+        <url-pattern>/ServletCaserne/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+    	<servlet-name>ServletCaserne</servlet-name>
+    	<url-pattern>/ServletCaserne/consulter</url-pattern>
+    </servlet-mapping>
+    
+    <!-- ServletFonction -->
+    <servlet>
+        <servlet-name>ServletFonction</servlet-name>
+        <servlet-class>servlet.ServletFonction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletFonction</servlet-name>
+        <url-pattern>/ServletFonction/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletFonction</servlet-name>
+        <url-pattern>/ServletFonction/consulter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletFonction</servlet-name>
+        <url-pattern>/ServletFonction/ajouter</url-pattern>
+    </servlet-mapping>
+    
+    <!-- ServletVehicule -->
+    <servlet>
+        <servlet-name>ServletVehicule</servlet-name>
+        <servlet-class>servlet.ServletVehicule</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletVehicule</servlet-name>
+        <url-pattern>/ServletVehicule/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletVehicule</servlet-name>
+        <url-pattern>/ServletVehicule/consulter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletVehicule</servlet-name>
+        <url-pattern>/ServletVehicule/ajouter</url-pattern>
+    </servlet-mapping>
+    
+    <!-- ServletTypeVehicule -->
+    <servlet>
+        <servlet-name>ServletTypeVehicule</servlet-name>
+        <servlet-class>servlet.ServletTypeVehicule</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletTypeVehicule</servlet-name>
+        <url-pattern>/ServletTypeVehicule/lister</url-pattern>
+    </servlet-mapping>
+    
+     <!-- ServletIntervention -->
+    <servlet>
+        <servlet-name>ServletIntervention</servlet-name>
+        <servlet-class>servlet.ServletIntervention</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletIntervention</servlet-name>
+        <url-pattern>/ServletIntervention/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletIntervention</servlet-name>
+        <url-pattern>/ServletIntervention/consulter</url-pattern>
+    </servlet-mapping>
+    
+     <!-- ServletGrade -->
+    <servlet>
+        <servlet-name>ServletGrade</servlet-name>
+        <servlet-class>servlet.ServletGrade</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletGrade</servlet-name>
+        <url-pattern>/ServletGrade/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletGrade</servlet-name>
+        <url-pattern>/ServletGrade/consulter</url-pattern>
+    </servlet-mapping>
+    
+     <!-- ServletSituation -->
+    <servlet>
+        <servlet-name>ServletSituation</servlet-name>
+        <servlet-class>servlet.ServletSituation</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletSituation</servlet-name>
+        <url-pattern>/ServletSituation/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletSituation</servlet-name>
+        <url-pattern>/ServletSituation/consulter</url-pattern>
+    </servlet-mapping>
+    
+    <!-- ServletDashboard -->
+    <servlet>
+        <servlet-name>ServletDashboard</servlet-name>
+        <servlet-class>servlet.ServletDashboard</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletDashboard</servlet-name>
+        <url-pattern>/dashboard</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletLogout -->
+    <servlet>
+        <servlet-name>ServletLogout</servlet-name>
+        <servlet-class>servlet.ServletLogout</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletLogout</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletCarte -->
+    <servlet>
+        <servlet-name>ServletCarte</servlet-name>
+        <servlet-class>servlet.ServletCarte</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletCarte</servlet-name>
+        <url-pattern>/carte</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletPompier supprimer -->
+    <servlet-mapping>
+        <servlet-name>ServletPompier</servlet-name>
+        <url-pattern>/ServletPompier/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletVehicule supprimer -->
+    <servlet-mapping>
+        <servlet-name>ServletVehicule</servlet-name>
+        <url-pattern>/ServletVehicule/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletProfil -->
+    <servlet>
+        <servlet-name>ServletProfil</servlet-name>
+        <servlet-class>servlet.ServletProfil</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletProfil</servlet-name>
+        <url-pattern>/profil</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletGrade ajouter/supprimer -->
+    <servlet-mapping>
+        <servlet-name>ServletGrade</servlet-name>
+        <url-pattern>/ServletGrade/ajouter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletGrade</servlet-name>
+        <url-pattern>/ServletGrade/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletCaserne ajouter/supprimer -->
+    <servlet-mapping>
+        <servlet-name>ServletCaserne</servlet-name>
+        <url-pattern>/ServletCaserne/ajouter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletCaserne</servlet-name>
+        <url-pattern>/ServletCaserne/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletIntervention ajouter/supprimer -->
+    <servlet-mapping>
+        <servlet-name>ServletIntervention</servlet-name>
+        <url-pattern>/ServletIntervention/ajouter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletIntervention</servlet-name>
+        <url-pattern>/ServletIntervention/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletSituation ajouter/supprimer -->
+    <servlet-mapping>
+        <servlet-name>ServletSituation</servlet-name>
+        <url-pattern>/ServletSituation/ajouter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletSituation</servlet-name>
+        <url-pattern>/ServletSituation/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletFormation -->
+    <servlet>
+        <servlet-name>ServletFormation</servlet-name>
+        <servlet-class>servlet.ServletFormation</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletFormation</servlet-name>
+        <url-pattern>/ServletFormation/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletFormation</servlet-name>
+        <url-pattern>/ServletFormation/ajouter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletFormation</servlet-name>
+        <url-pattern>/ServletFormation/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletConge -->
+    <servlet>
+        <servlet-name>ServletConge</servlet-name>
+        <servlet-class>servlet.ServletConge</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletConge</servlet-name>
+        <url-pattern>/ServletConge/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletConge</servlet-name>
+        <url-pattern>/ServletConge/ajouter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletConge</servlet-name>
+        <url-pattern>/ServletConge/supprimer</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletConge</servlet-name>
+        <url-pattern>/ServletConge/statut</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletPlanning -->
+    <servlet>
+        <servlet-name>ServletPlanning</servlet-name>
+        <servlet-class>servlet.ServletPlanning</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletPlanning</servlet-name>
+        <url-pattern>/ServletPlanning/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletPlanning</servlet-name>
+        <url-pattern>/ServletPlanning/ajouter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletPlanning</servlet-name>
+        <url-pattern>/ServletPlanning/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletMaintenance -->
+    <servlet>
+        <servlet-name>ServletMaintenance</servlet-name>
+        <servlet-class>servlet.ServletMaintenance</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletMaintenance</servlet-name>
+        <url-pattern>/ServletMaintenance/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletMaintenance</servlet-name>
+        <url-pattern>/ServletMaintenance/ajouter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletMaintenance</servlet-name>
+        <url-pattern>/ServletMaintenance/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletMateriel -->
+    <servlet>
+        <servlet-name>ServletMateriel</servlet-name>
+        <servlet-class>servlet.ServletMateriel</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletMateriel</servlet-name>
+        <url-pattern>/ServletMateriel/lister</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletMateriel</servlet-name>
+        <url-pattern>/ServletMateriel/ajouter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletMateriel</servlet-name>
+        <url-pattern>/ServletMateriel/supprimer</url-pattern>
+    </servlet-mapping>
+
+    <!-- Modifier mappings -->
+    <servlet-mapping>
+        <servlet-name>ServletPompier</servlet-name>
+        <url-pattern>/ServletPompier/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletGrade</servlet-name>
+        <url-pattern>/ServletGrade/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletCaserne</servlet-name>
+        <url-pattern>/ServletCaserne/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletVehicule</servlet-name>
+        <url-pattern>/ServletVehicule/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletSituation</servlet-name>
+        <url-pattern>/ServletSituation/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletIntervention</servlet-name>
+        <url-pattern>/ServletIntervention/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletFonction</servlet-name>
+        <url-pattern>/ServletFonction/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletTypeVehicule</servlet-name>
+        <url-pattern>/ServletTypeVehicule/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletFormation</servlet-name>
+        <url-pattern>/ServletFormation/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletConge</servlet-name>
+        <url-pattern>/ServletConge/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletPlanning</servlet-name>
+        <url-pattern>/ServletPlanning/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletMaintenance</servlet-name>
+        <url-pattern>/ServletMaintenance/modifier</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletMateriel</servlet-name>
+        <url-pattern>/ServletMateriel/modifier</url-pattern>
+    </servlet-mapping>
+
+    <!-- ServletTypeVehicule consulter/ajouter/supprimer -->
+    <servlet-mapping>
+        <servlet-name>ServletTypeVehicule</servlet-name>
+        <url-pattern>/ServletTypeVehicule/consulter</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ServletTypeVehicule</servlet-name>
+        <url-pattern>/ServletTypeVehicule/ajouter</url-pattern>
+    </servlet-mapping>
+
+    <session-config>
+        
+        
+        <session-timeout>
+            30
+        </session-timeout>
+    </session-config>
+</web-app>
